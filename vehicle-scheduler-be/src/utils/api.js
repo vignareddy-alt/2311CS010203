@@ -1,0 +1,10 @@
+const axios = require("axios");
+
+const api = axios.create({
+    baseURL: "http://4.224.186.213/evaluation-service",
+    headers: {
+        Authorization: "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJNYXBDbGFpbXMiOnsiYXVkIjoiaHR0cDovLzIwLjI0NC41Ni4xNDQvZXZhbHVhdGlvbi1zZXJ2aWNlIiwiZW1haWwiOiIyMzExY3MwMTAyMDNAbWFsbGFyZWRkeXVuaXZlcnNpdHkuYWMuaW4iLCJleHAiOjE3ODI4ODUzOTUsImlhdCI6MTc4Mjg4NDQ5NSwiaXNzIjoiQWZmb3JkIE1lZGljYWwgVGVjaG5vbG9naWVzIFByaXZhdGUgTGltaXRlZCIsImp0aSI6ImMxNjExNjlhLTM5YzAtNDBlMS1hMjRkLTQ4NzNiZDNiZTBlMCIsImxvY2FsZSI6ImVuLUlOIiwibmFtZSI6ImdhZGVlbGEgdmlnbmEiLCJzdWIiOiI0NjY3ZDRjYy1mN2QxLTRjMGEtYmJkZi05Y2IxZTNkN2E3NjQifSwiZW1haWwiOiIyMzExY3MwMTAyMDNAbWFsbGFyZWRkeXVuaXZlcnNpdHkuYWMuaW4iLCJuYW1lIjoiZ2FkZWVsYSB2aWduYSIsInJvbGxObyI6IjIzMTFjczEwMTIwMyIsImFjY2Vzc0NvZGUiOiJ4cFFkZGQiLCJjbGllbnRJRCI6IjQ2NjdkNGNjLWY3ZDEtNGMwYS1iYmRmLTljYjFlM2Q3YTc2NCIsImNsaWVudFNlY3JldCI6Ik5LZ2NKV251WFJObkFSUWQifQ.5ht-0AlUkiq_RUYp-Q5sel3z_rfRI27gVwn7GbupToM"
+    }
+});
+
+module.exports = api;
